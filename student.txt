@@ -2,4 +2,3 @@ Student Name
 Attendance: Enabled
 Registration: Enabled
 
-WRONG DATA
