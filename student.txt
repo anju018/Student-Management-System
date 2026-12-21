@@ -1,2 +1,4 @@
 Student Name
 Attendance: Enabled
+Registration: Enabled
+
